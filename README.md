@@ -1,2 +1,2 @@
 # goit-markup-hw-02
-Neoversity. HTML&amp;CSS. Homeworks 2
+https://yatsa-dev.github.io/goit-markup-hw-02
